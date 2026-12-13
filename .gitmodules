@@ -1,0 +1,21 @@
+[submodule "inbox-zero"]
+	path = inbox-zero
+	url = https://github.com/elie222/inbox-zero.git
+[submodule "Zero"]
+	path = Zero
+	url = https://github.com/Mail-0/Zero.git
+[submodule "executive-ai-assistant"]
+	path = executive-ai-assistant
+	url = https://github.com/langchain-ai/executive-ai-assistant.git
+[submodule "agents-from-scratch"]
+	path = agents-from-scratch
+	url = https://github.com/langchain-ai/agents-from-scratch.git
+[submodule "claude-email-triage"]
+	path = claude-email-triage
+	url = https://github.com/saginova-stack/claude-email-triage.git
+[submodule "private-triage-agent"]
+	path = private-triage-agent
+	url = https://github.com/haruval/private-triage-agent.git
+[submodule "inbox-agent"]
+	path = inbox-agent
+	url = https://github.com/AleBrito124356/inbox-agent.git
